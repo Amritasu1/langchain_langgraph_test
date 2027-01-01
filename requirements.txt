@@ -16,3 +16,14 @@ chromadb
 sentence_transformers
 faiss-cpu
 langchain-chroma
+fastapi
+langserve
+langgraph
+typing-extensions
+typing
+Ipython-display
+pprint
+os
+langgraph-prebuilt
+arxiv
+tavily-search
